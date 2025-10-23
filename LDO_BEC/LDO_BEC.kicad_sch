@@ -1331,6 +1331,15 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 77.47 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "a07248f4-722d-41f1-b990-4e6ba221c0c4")
 		)
@@ -1401,6 +1410,15 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 114.3 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "ca4c4903-a69a-4f38-91a1-a69b0cc96b08")
 		)
@@ -1463,6 +1481,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 99.06 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey" "CL10B104KC8NNNC"
 			(at 99.06 78.74 0)
 			(effects
 				(font
@@ -1605,6 +1632,15 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" "MSS1P3LHM3_A/H"
+			(at 124.46 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "7452b2bb-22d9-4bb6-a079-66e434b415e9")
 		)
@@ -1674,6 +1710,15 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 24.13 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "3d901682-029e-4ec8-bd2c-a6666ece64bd")
 		)
@@ -1733,6 +1778,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 88.9 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey" ""
 			(at 88.9 78.74 0)
 			(effects
 				(font
@@ -1811,6 +1865,15 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" "SMAJ60ALFCT-ND"
+			(at 57.15 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "d3b4a8dc-04c6-49bf-a6d0-866f5c0711cd")
 		)
@@ -1873,6 +1936,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 34.29 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey" "P5309-ND"
 			(at 34.29 78.74 0)
 			(effects
 				(font
@@ -1949,6 +2021,15 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 77.47 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "2"
 			(uuid "840c6150-9e1f-4543-b7cd-a2205406a5d7")
 		)
@@ -2012,6 +2093,15 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 144.78 85.09 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey" ""
 			(at 144.78 85.09 0)
 			(effects
 				(font
@@ -2183,7 +2273,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
+		(property "Value" "100n"
 			(at 49.53 80.0099 0)
 			(effects
 				(font
@@ -2211,6 +2301,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 45.72 78.74 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey" "CL10B104KC8NNNC"
 			(at 45.72 78.74 0)
 			(effects
 				(font
@@ -2355,6 +2454,15 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" "846-SML-D12P8WT86CT-ND"
+			(at 114.3 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "875f9d75-07d4-414f-ac0a-319c854941e3")
 		)
@@ -2425,6 +2533,15 @@
 				(hide yes)
 			)
 		)
+		(property "digikey" ""
+			(at 144.78 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "52711602-bd53-4023-b21f-65f98a316c15")
 		)
@@ -2483,6 +2600,15 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x01, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 24.13 74.93 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "digikey" ""
 			(at 24.13 74.93 0)
 			(effects
 				(font
